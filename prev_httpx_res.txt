@@ -437,7 +437,7 @@ https://m.www1.verisign.com [403] [ERROR: The request could not be satisfied] [c
 https://mail.www1.verisign.com [403] [ERROR: The request could not be satisfied] [cloudfront] [Amazon CloudFront,Amazon Web Services]
 https://mem-dr.verisign.com [200] [HSTS]
 https://mem.verisign.com [200] [HSTS]
-https://nsw-api.verisign.com [403] [403 Forbidden] [Apache HTTP Server,HSTS]
+https://nsw-api.verisign.com [403] [Apache HTTP Server,HSTS]
 https://nsw-config.verisign.com [404] [Page not found/Unkown error occured] [cloudfront] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
 https://nsw-service.verisign.com [404] [Page not found/Unkown error occured] [cloudfront] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
 https://nswm-service.verisign.com [404] [Page not found/Unkown error occured] [cloudfront] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
